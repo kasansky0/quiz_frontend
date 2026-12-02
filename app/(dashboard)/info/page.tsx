@@ -27,6 +27,22 @@ const InfoAndFormulas = () => {
                     </a>
                 </div>
 
+                {/* NETAPREP FEATURES */}
+                <div className="text-center px-2 -mt-2 mb-1">
+                    <h2 className="text-xs font-semibold text-neutral-800 mb-1">
+                        More ways to learn and connect
+                    </h2>
+                    <ul className="grid grid-cols-2 gap-x-3 gap-y-1 text-[11px] leading-4 text-neutral-600 text-left max-w-md mx-auto">
+                        <li>• Better quiz practice</li>
+                        <li>• Create and share questions</li>
+                        <li>• Practice community questions</li>
+                        <li>• Private messaging</li>
+                        <li>• Technician profiles and follows</li>
+                        <li>• Community posts and discussions</li>
+                        <li>• Technical learning resources</li>
+                    </ul>
+                </div>
+
                 {/* PROFILE CARD */}
                 <Link
                     href="/profile"
