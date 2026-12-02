@@ -32,15 +32,19 @@ const InfoAndFormulas = () => {
                     <h2 className="text-xs font-semibold text-neutral-800 mb-1">
                         More ways to learn and connect
                     </h2>
-                    <ul className="grid grid-cols-2 gap-x-3 gap-y-1 text-[11px] leading-4 text-neutral-600 text-left max-w-md mx-auto">
-                        <li>• Better quiz practice</li>
-                        <li>• Create and share questions</li>
-                        <li>• Practice community questions</li>
-                        <li>• Private messaging</li>
-                        <li>• Technician profiles and follows</li>
-                        <li>• Community posts and discussions</li>
-                        <li>• Technical learning resources</li>
+                    <ul className="space-y-1 text-[11px] leading-4 text-neutral-600 text-left max-w-sm mx-auto">
+                        <li>• Better quiz and calculator experience</li>
+                        <li>• Create, share, and practice questions from other users</li>
+                        <li>• Private messaging with notifications</li>
+                        <li>• User profiles, follows, and nickname customization</li>
+                        <li>• Choose to display your nickname or personal name</li>
+                        <li>• Community posts and discussions with notifications</li>
+                        <li>• Technical formulas and learning resources</li>
+                        <li>• Try the equipment-matching game</li>
                     </ul>
+                    <p className="text-[11px] leading-4 text-neutral-500 mt-2">
+                        Learn together. Share knowledge. Grow together.
+                    </p>
                 </div>
 
                 {/* PROFILE CARD */}
