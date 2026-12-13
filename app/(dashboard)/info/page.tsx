@@ -13,60 +13,6 @@ const InfoAndFormulas = () => {
                 {/* NETA JOB POSTINGS */}
                 <PositionCard />
 
-                {/* NETAPREP FEATURES */}
-                <div className="text-center px-2 -mt-2 mb-1">
-                    <h2 className="text-xs font-semibold text-neutral-800 mb-1">
-                        More ways to learn and connect
-                    </h2>
-                    <ul className="space-y-1 text-[11px] leading-4 text-neutral-600 text-left max-w-sm mx-auto">
-                        <li>• Better quiz and calculator experience</li>
-                        <li>• Create, share, and practice questions from other users</li>
-                        <li>• Private messaging with notifications</li>
-                        <li>• User profiles, follows, and nickname customization</li>
-                        <li>• Choose to display your nickname or personal name</li>
-                        <li>• Community posts and discussions with notifications</li>
-                        <li>• Technical formulas and learning resources</li>
-                        <li>• Try the equipment-matching game</li>
-                    </ul>
-                    <p className="text-[11px] leading-4 text-neutral-500 mt-2">
-                        Learn together. Share knowledge. Grow together.
-                    </p>
-                </div>
-
-                {/* PROFILE CARD */}
-                <Link
-                    href="/profile"
-                    className="block bg-white border border-neutral-200 rounded-xl p-5 shadow-sm hover:shadow-md transition active:scale-[0.99] text-center"
-                >
-                    <div className="flex items-center justify-center gap-2 text-lg font-semibold">
-                        {/* Profile SVG */}
-                        <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            fill="none"
-                            viewBox="0 0 24 24"
-                            strokeWidth={1.5}
-                            stroke="currentColor"
-                            className="w-5 h-5 text-blue-500"
-                        >
-                            <path
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.964 0A9 9 0 1 0 6.018 18.725m11.964 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75A3 3 0 1 1 9 9.75a3 3 0 0 1 6 0Z"
-                            />
-                        </svg>
-
-                        <span>Profile</span>
-                    </div>
-
-                    <div className="text-base text-neutral-600 mt-1">
-                        View your quiz stats, posts, comments, and reply notifications.
-                    </div>
-
-                    <div className="text-blue-500 text-base mt-3 font-medium">
-                        Open profile →
-                    </div>
-                </Link>
-
                 {/* QUIZ CARD */}
                 <Link
                     href="/quiz"
