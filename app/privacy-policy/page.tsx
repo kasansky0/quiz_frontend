@@ -119,7 +119,7 @@ const sections = [
   {
     heading: "16. Children",
     paragraphs: [
-      "Netaprep is not intended to be used in a manner that violates applicable age-related requirements.",
+      "Netaprep is not directed to children under 13. We do not knowingly collect personal information from children under 13. If we learn that a child under 13 has provided personal information, we will take reasonable steps to delete it. For questions or concerns, contact info@netaprep.com.",
     ],
   },
   {
@@ -135,7 +135,7 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalDocument
       title="Privacy Policy"
-      updated="December 2, 2026"
+      updated="December 12, 2026"
       intro="This Privacy Policy explains how Netaprep collects, uses, stores, and shares information when you use the Netaprep mobile application, website, and related services."
       sections={sections}
     />

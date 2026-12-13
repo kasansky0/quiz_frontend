@@ -2,8 +2,7 @@
 
 import { useSession } from "next-auth/react";
 import Link from "next/link";
-
-const APP_STORE_URL = ""; // Add the official App Store listing URL when published.
+import PositionCard from "@/app/PositionCard";
 
 // Info & Formulas Component
 const InfoAndFormulas = () => {
@@ -11,21 +10,8 @@ const InfoAndFormulas = () => {
         <div className="min-h-screen bg-black-200 text-black flex justify-center px-4 py-4">
             <div className="w-full max-w-xl space-y-4">
 
-                {/* APP STORE BADGE */}
-                <div className="flex justify-center">
-                    <a
-                        href={APP_STORE_URL || "#app-store-coming-soon"}
-                        target={APP_STORE_URL ? "_blank" : undefined}
-                        rel={APP_STORE_URL ? "noopener noreferrer" : undefined}
-                        aria-label="Download Netaprep on the App Store (coming soon)"
-                    >
-                        <img
-                            src="/images/app-store-badge.svg"
-                            alt="Download on the App Store"
-                            className="w-40 h-auto"
-                        />
-                    </a>
-                </div>
+                {/* NETA JOB POSTINGS */}
+                <PositionCard />
 
                 {/* NETAPREP FEATURES */}
                 <div className="text-center px-2 -mt-2 mb-1">

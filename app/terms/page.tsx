@@ -66,8 +66,8 @@ const sections = [
   {
     heading: "9. Blocking, Reporting, and Moderation",
     paragraphs: [
-      "You may use blocking controls where available to limit interactions with another user. Netaprep intends to provide reporting tools for users to flag content or conduct that may violate these Terms. Where reporting tools are available, reports may be reviewed to assess safety concerns and possible violations.",
-      "Netaprep may remove content, restrict features or messaging, suspend access, or terminate accounts when we reasonably believe these Terms or applicable law have been violated. Reporting tools and procedures will be reflected in the app when implemented.",
+      "You may use Netaprep's blocking and reporting tools to limit interactions with other users and report accounts, messages, community content, or other material that may violate these Terms. Reports may be reviewed to assess safety concerns and possible violations.",
+      "Netaprep may remove content, restrict features or messaging, warn users, suspend access, or permanently terminate accounts when we reasonably believe these Terms or applicable law have been violated. Submitting a report does not guarantee that a particular action will be taken.",
     ],
   },
   {
@@ -92,7 +92,7 @@ const sections = [
   {
     heading: "13. Suspension and Termination",
     paragraphs: [
-      "We may restrict, suspend, or terminate access to all or part of Netaprep when reasonably necessary to protect users, enforce these Terms, address security or fraud concerns, comply with law, or protect the service.",
+      "We may restrict, suspend, or permanently terminate access to all or part of Netaprep when reasonably necessary to protect users, enforce these Terms, address security or fraud concerns, comply with law, or protect the service. Where permitted by law, we may take these actions with or without prior notice.",
       "You may stop using the service and request account deletion through the app.",
     ],
   },
@@ -123,7 +123,7 @@ export default function TermsPage() {
   return (
     <LegalDocument
       title="Terms of Use"
-      updated="December 2, 2026"
+      updated="December 12, 2026"
       intro="These Terms of Use govern your access to and use of the Netaprep mobile application, website, and related services."
       sections={sections}
     />
