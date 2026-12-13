@@ -34,6 +34,7 @@ const sections = [
     paragraphs: [
       "Netaprep is an educational preparation resource. Practice questions, explanations, scores, and study materials are provided to support learning. Use of Netaprep does not guarantee passing an examination, obtaining a certification, meeting a licensing requirement, or achieving any particular employment outcome.",
       "You remain responsible for verifying official examination and certification requirements.",
+      "Netaprep is an independent educational platform and is not affiliated with, sponsored by, or endorsed by the InterNational Electrical Testing Association (NETA). Practice questions and educational materials are provided for study and preparation purposes only and are not represented as official NETA examination questions.",
     ],
   },
   {
@@ -61,6 +62,7 @@ const sections = [
     paragraphs: [
       "You retain rights you may have in content you submit. You grant Netaprep a non-exclusive, worldwide, royalty-free license to host, store, reproduce, process, display, and distribute that content as reasonably necessary to operate, secure, and provide the features you use.",
       "This license is limited to those service-related purposes and ends when the content is deleted from our active systems, subject to legitimate retention, backup, legal, and operational requirements.",
+      "Users are responsible for ensuring that questions, answers, and other materials they submit or publish are original or that they have permission to share them. Users may not upload copyrighted materials, proprietary question banks, or confidential examination questions without authorization. Netaprep reserves the right to remove content that violates these Terms or infringes another party's rights.",
     ],
   },
   {
