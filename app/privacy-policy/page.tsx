@@ -91,8 +91,8 @@ const sections = [
   {
     heading: "12. Reporting and Safety",
     paragraphs: [
-      "Netaprep intends to provide tools for users to report inappropriate behavior or content. If reporting tools are made available and you submit a report, the information processed may include your account identifier, the reported account or content, the reason and details you provide, and the date and time of the report.",
-      "Reports may be reviewed to investigate safety concerns and enforce our Terms of Use. The availability and operation of reporting tools will be reflected in the app when implemented.",
+      "Netaprep provides tools that allow users to report inappropriate behavior, accounts, messages, and other content. When you submit a report, we may process information such as your account identifier, the reported account or content, the reason for the report, any additional details you provide, and the date and time of submission.",
+      "Reports are stored and used to review safety concerns, investigate potential violations, and enforce our Terms of Use. We may retain report information as reasonably necessary for safety, moderation, security, and enforcement purposes.",
     ],
   },
   {
